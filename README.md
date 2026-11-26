@@ -1,8 +1,9 @@
----
-title: Final Project
-author: Odoba Okwuosa
-output: github_document
----
+# Final Project
+
+## To create report
+ - Make sure your working directory is the project directory
+ - Run `make` in terminal 
+ 
 ## Code description
 
 `code/01_setup.R`
@@ -28,4 +29,12 @@ output: github_document
 `Makefile`
 
   - contains rules for building the report
+  - `make` or `make final.html`: builds report
+  - `make setup`: loads and saves dataset in data folder
+  - `make output`: makes table and figure and saves them in output folder
+  - `make clean`: deletes generated files
+  - `make install`: restores packages from renv.lock
+  
+
+
 
