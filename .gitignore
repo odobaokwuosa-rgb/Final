@@ -5,3 +5,6 @@ data/*.rds
 #files in the project directory
 *.html
 *.Rproj
+.Rproj.user
+.RData
+.Rhistory
