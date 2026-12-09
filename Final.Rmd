@@ -1,5 +1,5 @@
 ---
-title: "Final Project 2"
+title: "Final Project"
 author: "Okwuosa, Odoba"
 date: "`r Sys.Date()`"
 output: html_document
