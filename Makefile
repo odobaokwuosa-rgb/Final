@@ -12,7 +12,7 @@ clean:
 	rm -f output/*.rds data/*.rds report/Final.html
 report:
 	mkdir -p report
-	docker run -v "$$(pwd)/report":/home/rstudio/project/report odoba/final
+	docker run --rm -v "$$(pwd)/report":/home/rstudio/project/report odoba/final
 report-windows:
 	mkdir -p report
-	docker run -v "/$$(pwd)/report":/home/rstudio/project/report odoba/final
+	docker run --rm -v "/$$(pwd)/report":/home/rstudio/project/report odoba/final
