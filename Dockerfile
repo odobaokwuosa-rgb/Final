@@ -1,6 +1,5 @@
 FROM rocker/tidyverse:4.5.1 AS base
 
-RUN mkdir /home/rstudio/project
 WORKDIR /home/rstudio/project
 
 RUN mkdir -p renv
@@ -23,14 +22,14 @@ COPY --from=base /home/rstudio/project .
 
 COPY Makefile Final.Rmd .
 
-RUN mkdir code output final_report
+RUN mkdir code output report
 
 COPY data/health_indicators.csv data/
 
 COPY code/* code/
 
 # entry point
-CMD make && cp *.html final_report
+CMD make && cp *.html report
 
 
 

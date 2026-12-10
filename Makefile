@@ -1,4 +1,4 @@
-final.html: Final.Rmd code/03_render_report.R output
+Final.html: Final.Rmd code/03_render_report.R output
 	Rscript code/03_render_report.R
 
 .PHONY: install setup output clean report report-windows
@@ -9,10 +9,10 @@ setup:
 output: setup
 	Rscript code/02_make_output.R
 clean:
-	rm -f output/*.rds data/*.rds final.html
+	rm -f output/*.rds data/*.rds report/Final.html
 report:
 	mkdir -p report
-	docker run -v "$$(pwd)/report":/home/rstudio/project/final_report odoba/final:latest
+	docker run -v "$$(pwd)/report":/home/rstudio/project/report odoba/final
 report-windows:
 	mkdir -p report
-	docker run -v "/$$(pwd)/report":/home/rstudio/project/final_report odoba/final:latest
+	docker run -v "/$$(pwd)/report":/home/rstudio/project/report odoba/final
